@@ -1,0 +1,18 @@
+# В текущей версии репозитория отслеживается только комплект скилла СТРУК.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/LICENSING.md
+!/UNIVERSAL-PROMPT.md
+!/COMPATIBILITY.md
+!/struk.zip
+!/assets/
+!/assets/struk-method.png
+!/struk/
+!/struk/SKILL.md
+!/struk/LICENSE
+!/struk/agents/
+!/struk/agents/openai.yaml
+!/struk/references/
+!/struk/references/goal-check.md
